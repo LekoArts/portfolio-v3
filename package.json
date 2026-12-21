@@ -22,7 +22,7 @@
 		"new-post": "tsx ./scripts/writing.ts"
 	},
 	"dependencies": {
-		"@astrojs/markdown-satteri": "0.4.10",
+		"@astrojs/markdown-satteri": "0.5.0",
 		"@astrojs/mdx": "8.2.0",
 		"@astrojs/netlify": "8.2.15",
 		"@astrojs/react": "7.1.10",
@@ -58,7 +58,7 @@
 		"@antfu/eslint-config": "^10.0.0",
 		"@astrojs/check": "0.9.12",
 		"@clack/prompts": "^1.9.0",
-		"@netlify/edge-functions": "^4.0.4",
+		"@netlify/edge-functions": "^5.1.1",
 		"@playwright/test": "^1.66.1",
 		"@sindresorhus/slugify": "^4.0.1",
 		"@types/culori": "^4.0.1",
